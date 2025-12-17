@@ -1,0 +1,62 @@
+{
+  "aries": {
+    "title": "Aries",
+    "image": "/images/rashi/rr1.jpg",
+    "fullDescription": "Aries (Mesha)\nCareer & Finances: The year begins with Jupiter in your 2nd house, enhancing income and financial stability. From May 14, Jupiter moves into your 3rd house, favoring communication and networking, which can lead to career advancements. Saturn's transit into your 12th house after March may bring hidden expenses, so prudent financial planning is advised.\n\nRelationships: Venus's early-year influence boosts charm and social connections. However, Mars's energy may cause impulsiveness; maintaining patience is key.\n\nHealth: Focus on maintaining a balanced lifestyle to manage potential stress and avoid burnout."
+  },
+  "taurus": {
+    "title": "Taurus",
+    "image": "/images/rashi/rr2.jpg",
+    "fullDescription": "2. Taurus (Vrishabha)\nElement: Earth\n\nRuling Planet: Venus\n\nCharacteristics: Reliable, practical, patient, determined, loyal, and sensual. Taurus natives appreciate beauty and comfort, are strong-willed, and enjoy stability in life."
+  },
+  "gemini": {
+    "title": "Gemini",
+    "image": "/images/rashi/rr3.jpg",
+    "fullDescription": "3. Gemini (Mithuna)\nElement: Air\n\nRuling Planet: Mercury\n\nCharacteristics: Curious, adaptable, communicative, witty, social, and intelligent. Gemini natives are versatile, enjoy learning, and are often seen as dual-natured, sometimes changing their opinions or moods frequently."
+  },
+  "cancer": {
+    "title": "Cancer",
+    "image": "/images/rashi/rr4.jpg",
+    "fullDescription": "4. Cancer (Karka)\nElement: Water\n\nRuling Planet: Moon\n\nCharacteristics: Nurturing, emotional, intuitive, protective, empathetic, and sentimental. Cancer natives are deeply connected to home and family, and they value emotional security and comfort."
+  },
+  "leo": {
+    "title": "Leo",
+    "image": "/images/rashi/rr5.jpg",
+    "fullDescription": "5. Leo (Simha)\nElement: Fire\n\nRuling Planet: Sun\n\nCharacteristics: Charismatic, confident, creative, generous, and ambitious. Leo natives love the spotlight, are natural leaders, and are often seen as warm-hearted and dramatic."
+  },
+  "virgo": {
+    "title": "Virgo",
+    "image": "/images/rashi/rr6.jpg",
+    "fullDescription": "6. Virgo (Kanya)\nElement: Earth\n\nRuling Planet: Mercury\n\nCharacteristics: Practical, analytical, detail-oriented, humble, and organized. Virgo natives are perfectionists, have a strong sense of duty, and are often focused on self-improvement and helping others."
+  },
+  "libra": {
+    "title": "Libra",
+    "image": "/images/rashi/rr7.jpg",
+    "fullDescription": "7. Libra (Tula)\nElement: Air\n\nRuling Planet: Venus\n\nCharacteristics: Charming, diplomatic, social, cooperative, and fair-minded. Libra natives value relationships, balance, and harmony, and often seek peace and beauty in their surroundings."
+  },
+  "scorpio": {
+    "title": "Scorpio",
+    "image": "/images/rashi/rr8.jpg",
+    "fullDescription": "8. Scorpio (Vrishchika)\nElement: Water\n\nRuling Planet: Mars (and Pluto)\n\nCharacteristics: Intense, determined, mysterious, passionate, and resourceful. Scorpio natives are deeply emotional, strong-willed, and have a sharp intuition. They can be both secretive and transformative."
+  },
+  "saggitarus": {
+    "title": "Saggitarus",
+    "image": "/images/rashi/rr9.jpg",
+    "fullDescription": "9. Sagittarius (Dhanu)\nElement: Fire\n\nRuling Planet: Jupiter\n\nCharacteristics: Optimistic, adventurous, philosophical, honest, and independent. Sagittarius natives are freedom-loving, love exploration and travel, and enjoy seeking knowledge and truth."
+  },
+  "capricorn": {
+    "title": "Capricorn",
+    "image": "/images/rashi/rr10.jpg",
+    "fullDescription": "10. Capricorn (Makara)\nElement: Earth\n\nRuling Planet: Saturn\n\nCharacteristics: Ambitious, disciplined, practical, responsible, and patient. Capricorn natives are focused on long-term goals, highly organized, and value tradition and stability."
+  },
+  "aquarius": {
+    "title": "Aquarius",
+    "image": "/images/rashi/rr11.jpg",
+    "fullDescription": "11. Aquarius (Kumbha)\nElement: Air\n\nRuling Planet: Saturn (and Uranus)\n\nCharacteristics: Innovative, intellectual, independent, humanitarian, and eccentric. Aquarius natives are forward-thinking, progressive, and often seek to improve society or bring about change."
+  },
+  "pisces": {
+    "title": "Pisces",
+    "image": "/images/rashi/rr12.jpg",
+    "fullDescription": "12. Pisces (Meena)\nElement: Water\n\nRuling Planet: Jupiter (and Neptune)\n\nCharacteristics: Compassionate, intuitive, artistic, sensitive, and empathetic. Pisces natives are deeply spiritual, imaginative, and often dreamers, with a strong connection to emotions and the unseen world."
+  }
+}
